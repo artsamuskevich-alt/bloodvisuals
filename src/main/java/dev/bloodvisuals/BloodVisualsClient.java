@@ -72,7 +72,7 @@ public final class BloodVisualsClient implements ClientModInitializer {
         if (client.world == null) return;
         Vec3d pos = target.getPos();
         float scale = SETTINGS.particleScale;
-        DustParticleEffect redDust = new DustParticleEffect(new Vector3f(0.95f, 0.05f, 0.08f), scale);
+        DustParticleEffect redDust = new DustParticleEffect(0xF20D14, scale);
         for (int i = 0; i < SETTINGS.particleCount; i++) {
             double ox = (client.world.random.nextDouble() - 0.5) * target.getWidth();
             double oy = client.world.random.nextDouble() * target.getHeight();
