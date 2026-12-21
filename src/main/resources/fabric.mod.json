@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "bloodvisuals",
+  "version": "${version}",
+  "name": "Blood Visuals",
+  "description": "Configurable red hit particles and a small hit indicator for Minecraft.",
+  "authors": ["Blood Visuals"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.bloodvisuals.BloodVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
